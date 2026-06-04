@@ -10,6 +10,9 @@
 new
 
 
-new 1
+## Plan for feature #2
+- Implement sub-fuature 1
+- Implement sub-fuature 2
+- Implement sub-fuature 3
 
 
